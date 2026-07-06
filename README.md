@@ -38,7 +38,5 @@ donut chart (order status breakdown), a line chart (monthly revenue trend),
 and slicers (Product, Order Status).
 - `Project4.pbix`
 - `Project4.png`
+![Dashboard Screenshot](./Project4-Dashboard/Project4.png)
 
-## About Me
-BCA Graduate (2026) | Aspiring Data Analyst | Skilled in Python, SQL, 
-Power BI, and Excel
